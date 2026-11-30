@@ -1,0 +1,11 @@
+Host github.com-samuelvitorr
+    HostName github.com
+    User git
+    IdentityFile C:/Users/Samuel/.ssh/id_ed25519_samuelvitorr
+    IdentitiesOnly yes
+
+Host mdgeo-vps
+    HostName 192.168.1.44
+    User guilherme
+    IdentityFile C:/Users/Samuel/.ssh/id_ed25519_vps_mdgeo
+    IdentitiesOnly yes

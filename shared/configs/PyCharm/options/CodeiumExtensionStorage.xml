@@ -1,0 +1,24 @@
+<application>
+  <component name="com.codeium.intellij.utilities.ExtensionStorage">
+    <option name="cascadeModelExplicitlySet" value="false" />
+    <option name="cascadeOnboardingCompleted" value="true" />
+    <option name="firstInstall" value="false" />
+    <option name="hasShownNewCompletionApiNotification" value="true" />
+    <option name="hasShownPreReleaseNotification" value="true" />
+    <option name="installationId" value="d5b8ed4d-f7cf-4d22-b168-8373fa588f7f" />
+    <option name="lastChangelogVersionShown" value="2.12.27" />
+    <option name="loggedFirstInstall" value="true" />
+    <option name="migrationMarkers">
+      <set>
+        <option value="lastSelectedCascadeModelUids" />
+        <option value="completionMode" />
+        <option value="cascadePlannerMode" />
+        <option value="lastSelectedSmartFriendModelUid" />
+        <option value="cascadeModelExplicitlySet" />
+        <option value="pinnedCascadeModelUids" />
+        <option value="autoContinue" />
+        <option value="allowCascadeAccessGitignoreFiles" />
+      </set>
+    </option>
+  </component>
+</application>

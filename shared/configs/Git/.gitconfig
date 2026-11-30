@@ -1,0 +1,4 @@
+[safe]
+	directory = %(prefix)///mdserver/projetos/__USO_GERAL/MOD_AUTOMACAO/Projetos/Validacao-de-dados-HIDROLOGICOS
+	directory = %(prefix)///mdserver/projetos/__USO_GERAL/MOD_AUTOMACAO/Projetos/DashBoard Cronograma
+	directory = %(prefix)///mdserver/projetos/__USO_GERAL/MOD_AUTOMACAO/Projetos/MDGeo Sistema

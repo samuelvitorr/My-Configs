@@ -1,0 +1,17 @@
+<application>
+  <component name="DimensionService">
+    <size key="GridCell.Tab.0.left.0.0.1920.1080@120dpi" width="1808" height="512" />
+    <size key="GridCell.Tab.0.center.0.0.1920.1080@120dpi" width="1808" height="512" />
+    <size key="GridCell.Tab.0.right.0.0.1920.1080@120dpi" width="1808" height="512" />
+    <size key="GridCell.Tab.0.bottom.0.0.1920.1080@120dpi" width="1808" height="512" />
+  </component>
+  <component name="WindowManager">
+    <frame x="-4" y="3" width="1928" height="1020" />
+  </component>
+  <component name="WindowStateApplicationService">
+    <state x="960" y="452" width="800" height="650" key="WELCOME_SCREEN" timestamp="1785867572462">
+      <screen x="0" y="0" width="1920" height="1032" />
+    </state>
+    <state x="960" y="452" width="800" height="650" key="WELCOME_SCREEN/0.0.1920.1032" timestamp="1785867572462" />
+  </component>
+</application>

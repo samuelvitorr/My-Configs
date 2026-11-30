@@ -1,0 +1,100 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="EditorBackSpace">
+      <i c="32" l="1787083854320" />
+    </e>
+    <e n="EditorCopy">
+      <i c="5" l="1787083862592" />
+    </e>
+    <e n="EditorDown">
+      <i c="1" l="1787083833571" />
+    </e>
+    <e n="EditorEnter">
+      <i c="2" l="1787083853358" />
+    </e>
+    <e n="EditorLeft">
+      <i c="5" l="1787083835680" />
+    </e>
+    <e n="EditorPaste">
+      <i c="1" l="1785960478222" />
+    </e>
+    <e n="EditorRight">
+      <i c="2" l="1787083835498" />
+    </e>
+    <e n="EditorTab">
+      <i c="3" l="1787083834109" />
+    </e>
+    <e n="RedesignedRunConfigurationSelector">
+      <i c="3" l="1787083680278" />
+    </e>
+    <e n="Register">
+      <i c="1" l="1787083424382" />
+    </e>
+    <e n="Run">
+      <i c="2" l="1787083815425" />
+    </e>
+    <e n="SaveAll">
+      <i c="1" l="1785867781422" />
+    </e>
+    <e n="SettingsEntryPoint">
+      <i c="3" l="1787082823258" />
+    </e>
+    <e n="ShowSettings">
+      <i c="1" l="1787083702206" />
+    </e>
+    <e n="Stop">
+      <i c="2" l="1787083858520" />
+    </e>
+    <e n="TrialStateWidget">
+      <i c="1" l="1787083911378" />
+    </e>
+    <e n="WelcomeScreen.OpenDirectoryProject">
+      <i c="1" l="1785867610105" />
+    </e>
+    <e n="com.codeium.intellij.auth.CodeiumAuthService$login$1$2$1">
+      <i c="1" l="1785960470398" />
+    </e>
+    <e n="com.intellij.execution.impl.ConsoleViewImpl$ClearThisConsoleAction">
+      <i c="1" l="1787083865598" />
+    </e>
+    <e n="com.intellij.execution.impl.NewRunConfigurationPopup$7">
+      <i c="3" l="1787083667568" />
+    </e>
+    <e n="com.intellij.grazie.ide.notification.GrazieToastNotifications$showMissedLanguages$5">
+      <i c="1" l="1787083498092" />
+    </e>
+    <e n="com.intellij.ide.ReopenProjectAction">
+      <i c="1" l="1787083948123" />
+    </e>
+    <e n="com.intellij.notification.NotificationAction$Simple">
+      <i c="2" l="1787082869476" />
+    </e>
+    <e n="com.intellij.openapi.fileEditor.impl.tabActions.CloseTab">
+      <i c="4" l="1787083932664" />
+    </e>
+    <e n="com.intellij.openapi.updateSettings.impl.UpdateSettingsEntryPointActionProvider$2">
+      <i c="1" l="1785867643623" />
+    </e>
+    <e n="com.intellij.openapi.updateSettings.impl.UpdateSettingsEntryPointActionProvider$IdeUpdateAction">
+      <i c="2" l="1787082825842" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
+      <i c="25" l="1787084518273" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.customFrameDecorations.header.toolbar.MainMenuButton$ShowMenuAction">
+      <i c="1" l="1787083694894" />
+    </e>
+    <e n="com.intellij.terminal.frontend.action.SendShortcutToTerminalAction">
+      <i c="1" l="1787083890599" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$HideAction">
+      <i c="6" l="1787083993019" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$ShowOptionsAction">
+      <i c="1" l="1785867944288" />
+    </e>
+    <e n="editRunConfigurations">
+      <i c="2" l="1787083685330" />
+    </e>
+  </component>
+</application>

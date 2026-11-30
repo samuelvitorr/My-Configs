@@ -1,0 +1,58 @@
+<application>
+  <component name="GraziConfig">
+    <option name="enabledLanguages">
+      <set>
+        <option value="English (US)" />
+        <option value="Portuguese (Portugal)" />
+      </set>
+    </option>
+    <option name="domainDisabledRules">
+      <map>
+        <entry key="Commit">
+          <value>
+            <set />
+          </value>
+        </entry>
+        <entry key="AIPrompt">
+          <value>
+            <set />
+          </value>
+        </entry>
+        <entry key="CodeDocumentation">
+          <value>
+            <set />
+          </value>
+        </entry>
+        <entry key="CodeComment">
+          <value>
+            <set />
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="domainEnabledRules">
+      <map>
+        <entry key="Commit">
+          <value>
+            <set />
+          </value>
+        </entry>
+        <entry key="AIPrompt">
+          <value>
+            <set />
+          </value>
+        </entry>
+        <entry key="CodeDocumentation">
+          <value>
+            <set />
+          </value>
+        </entry>
+        <entry key="CodeComment">
+          <value>
+            <set />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</application>

@@ -1,0 +1,7 @@
+<application>
+  <component name="GithubAccounts">
+    <account name="NEMO-MDGEO" id="eb84d1c5-7984-4114-bfb7-9901ac1bcf8b">
+      <server host="github.com" />
+    </account>
+  </component>
+</application>

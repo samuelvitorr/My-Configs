@@ -1,7 +1,30 @@
+# Git
 **/.git/
+
+# Node
 node_modules/
-Opencode/bin/
-Opencode/node_modules/
-Opencode/package.json
-Opencode/bun.lock
-Opencode/package-lock.json
+shared/configs/Opencode/bin/
+shared/configs/Opencode/node_modules/
+
+# Credentials & secrets
+*.env
+*.env.*
+*.crd
+shared/configs/Opencode/service.json
+
+# Nunca versionar chaves privadas SSH
+shared/configs/SSH/*
+!shared/configs/SSH/config
+!shared/configs/SSH/known_hosts
+!shared/configs/SSH/known_hosts.old
+!shared/configs/SSH/*.pub
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor swap files
+*.swp
+*.swo
+*~
