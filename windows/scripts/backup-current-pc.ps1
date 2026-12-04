@@ -17,7 +17,6 @@ $NvimSrc = "$env:LOCALAPPDATA\nvim"
 $NvimDest = Join-Path $Shared "Nvim"
 
 if (Test-Path $NvimSrc) {
-    Remove-Item "$NvimDest\*" -Recurse -Force -ErrorAction SilentlyContinue
     New-Item -ItemType Directory -Path $NvimDest -Force | Out-Null
 
     # Arquivos principais
@@ -123,7 +122,7 @@ $OpenCodeDest = Join-Path $Shared "Opencode"
 
 if (Test-Path $OpenCodeSrc) {
     New-Item -ItemType Directory -Path $OpenCodeDest -Force | Out-Null
-    Robocopy $OpenCodeSrc $OpenCodeDest /E /XD node_modules .git /NFL /NDL /NJH /NJS /NC /NS /NP | Out-Null
+    Robocopy $OpenCodeSrc $OpenCodeDest /E /XD node_modules .git /XF service.json .env .env.* /NFL /NDL /NJH /NJS /NC /NS /NP | Out-Null
     Write-Host "  ✅ OpenCode" -ForegroundColor Green
 }
 

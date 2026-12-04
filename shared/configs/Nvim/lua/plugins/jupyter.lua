@@ -1,4 +1,4 @@
-return {
+﻿return {
     {
         "benlubas/molten-nvim",
         build = ":UpdateRemotePlugins",
@@ -47,9 +47,18 @@ return {
         dependencies = { "nvim-treesitter/nvim-treesitter", "neovim/nvim-lspconfig" },
         init = function()
             -- Windows fix: the kernel bridge reads stdin as cp1252 by default,
-            -- mangling UTF-8 (ç -> "Ã§" -> SyntaxError). Force UTF-8 on all
+            -- mangling UTF-8 (�� -> "ǟ��" -> SyntaxError). Force UTF-8 on all
             -- Python child processes of nvim (including the bridge).
             vim.env.PYTHONIOENCODING = "utf-8"
+
+            -- ipynb nao tem parser treesitter; desliga TS/highlight nesse ft para evitar erro
+            vim.api.nvim_create_autocmd("FileType", {
+                pattern = "ipynb",
+                callback = function(args)
+                    pcall(vim.treesitter.stop, args.buf)
+                    vim.bo[args.buf].syntax = ""
+                end,
+            })
         end,
         opts = {},
     },

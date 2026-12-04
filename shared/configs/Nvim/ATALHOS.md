@@ -1,44 +1,46 @@
-# Neovim — Atalhos e Comandos
+﻿# Neovim - Atalhos e Comandos
 
 ## Sistema
 
-| Item | Configuração |
+| Item | Configuracao |
 |---|---|
 | Base | LazyVim |
-| Leader | `Espaço` |
+| Leader | `Espaco` |
 | Shell | fish (`set -gx TERM tmux-256color`) |
 | Tmux | prefix `C-s`, default-terminal `tmux-256color` |
 | Terminal | kitty (truecolor, graphics protocol) |
 | Tema | Catppuccin Mocha (auto theme) |
+| Completion | `blink.cmp` (LSP/snippets/path/buffer) |
+| AI inline | Supermaven (ativo); fallbacks desativados: Copilot nativo (nvim 0.12+) e minuet-ai |
 
 ## Atalhos Globais
 
-| Atalho | Modo | Descrição |
+| Atalho | Modo | Descricao |
 |--------|------|-----------|
 | `jj` | i | Sair do modo Insert |
 | `<C-s>` | n,i | Salvar arquivo |
 | `<C-q>` | n,i | Salvar e sair |
 | `<C-h/j/k/l>` | n | Navegar entre splits |
-| `+` / `-` | n | Incrementar/decrementar número |
+| `+` / `-` | n | Incrementar/decrementar numero |
 
 ## Leader Shortcuts
 
 ### Arquivos e Buffers
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `<leader>w` | Salvar arquivo |
 | `<leader>h` | Limpar busca (nohlsearch) |
 | `<leader>ba` | Fechar todos os buffers |
 | `<leader>bd` | Fechar buffer atual |
-| `<leader>bu` | Reabrir último buffer |
-| `<Tab>` | Próximo buffer |
+| `<leader>bu` | Reabrir ultimo buffer |
+| `<Tab>` | Proximo buffer |
 | `<S-Tab>` | Buffer anterior |
-| `<leader><tab>` | Alternar último buffer |
+| `<leader><tab>` | Alternar ultimo buffer |
 
 ### Busca (Snacks Picker)
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `<leader>ff` | Find files |
 | `<leader>fg` | Git files |
@@ -54,7 +56,7 @@
 
 ### Grep e Texto
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `<leader>sg` | Grep (live) |
 | `<leader>sb` | Buffer lines |
@@ -65,12 +67,12 @@
 
 ### LSP e Diagnostics
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
-| `gd` | Ir para definição |
-| `gD` | Ir para declaração |
-| `gr` | Referências |
-| `gI` | Implementações |
+| `gd` | Ir para definicao |
+| `gD` | Ir para declaracao |
+| `gr` | Referencias |
+| `gI` | Implementacoes |
 | `gy` | Type definition |
 | `K` | Hover |
 | `<leader>rn` | Renomear |
@@ -81,7 +83,7 @@
 
 ### Git
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `<leader>gg` | LazyGit |
 | `<leader>gb` | Git branches |
@@ -94,9 +96,9 @@
 
 ### Visual / Wrap
 
-| Atalho | Modo | Descrição |
+| Atalho | Modo | Descricao |
 |--------|------|-----------|
-| `<leader>wp` | v | Wrap parênteses `( )` |
+| `<leader>wp` | v | Wrap parenteses `( )` |
 | `<leader>wq` | v | Wrap aspas simples `' '` |
 | `<leader>wQ` | v | Wrap aspas duplas `" "` |
 | `<leader>ws` | v | Wrap colchetes `[ ]` |
@@ -110,13 +112,13 @@
 
 ### Neo-tree (Explorer)
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `<leader>e` | Toggle Neo-tree |
 
 ### Telescope (fallback)
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `<leader>ff` | Find files |
 | `<leader>fg` | Live grep |
@@ -129,111 +131,123 @@
 
 ### LazyGit
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `<leader>gg` | Abrir LazyGit |
 
 ### Neotest
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
-| `<leader>tt` | Rodar teste mais próximo |
+| `<leader>tt` | Rodar teste mais proximo |
 | `<leader>tf` | Rodar testes do arquivo |
 | `<leader>ts` | Toggle resumo de testes |
 
 ### Quick Todo
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `<leader>qt` | Abrir lista de tarefas |
 | `:QuickTodo` | Comando |
 
 ### Doing (task na statusline)
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `<leader>da` | Adicionar tarefa |
 | `<leader>de` | Editar tarefa |
 | `<leader>dn` | Marcar como done |
-| `<leader>dt` | Toggle conclusão |
+| `<leader>dt` | Toggle conclusao |
 
 ### Dooing (task manager)
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `<leader>td` | Abrir/fechar gerenciador |
 | `:Dooing` | Comando |
 
 ### Timerly (Pomodoro)
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `:Timer` | Abrir timer (esconde UI) |
 | `:TimerlyToggle` | Comando direto |
 
 ### Todo Comments
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `<leader>td` | Lista de todos (Telescope) |
 
 ### OpenCode (AI)
 
-| Atalho | Modo | Descrição |
+| Atalho | Modo | Descricao |
 |--------|------|-----------|
 | `<C-a>` | n,x | Perguntar ao opencode |
-| `<C-x>` | n,x | Selecionar ação |
+| `<C-x>` | n,x | Selecionar acao |
 | `<C-.>` | n,t | Toggle painel |
 | `go` | n,x | Adicionar range |
 | `goo` | n | Adicionar linha |
 | `<S-C-u>` | n | Scroll up |
 | `<S-C-d>` | n | Scroll down |
 
+### AI Completion (inline)
+
+| Atalho | Modo | Descricao |
+|--------|------|-----------|
+| `<C-a>` | i | Supermaven: aceitar sugestao |
+| `<C-q>` | i | Supermaven: aceitar palavra |
+| `<C-x>` | i | Supermaven: limpar sugestao |
+
+Fallbacks (desativados por padrao, configurar em `lua/plugins/completion.lua`):
+- Copilot inline nativo (Neovim 0.12+ + `copilot-language-server`): setar `servers.copilot.enabled = true`; aceita com `<M-l>`.
+- minuet-ai.nvim: setar `enabled = true`, escolher provider (Gemini/Ollama/OpenAI) e `api_key` env.
+
 ### KNAP (Markdown Preview)
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `<leader>kp` | Toggle preview |
 | `<leader>kj` | Pular para preview |
 
 ### DBee (Database)
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `<leader>db` | Toggle DBee |
 | `:DBeeToggle` | Comando |
 
 ### Oil (File manager)
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
-| `-` | Abrir diretório pai |
+| `-` | Abrir diretorio pai |
 
 ### Which-key
 
-| Atalho | Descrição |
+| Atalho | Descricao |
 |--------|-----------|
 | `<leader>?` | Mostrar keymaps do buffer |
 
 ### Session
 
-| Comando | Descrição |
+| Comando | Descricao |
 |---------|-----------|
-| `:SessionSave` | Salvar sessão |
-| `:SessionRestore` | Restaurar sessão |
-| `:SessionDelete` | Deletar sessão |
+| `:SessionSave` | Salvar sessao |
+| `:SessionRestore` | Restaurar sessao |
+| `:SessionDelete` | Deletar sessao |
 
-## Notificações
+## Notificacoes
 
 ```
-vim.notify() → Noice (routes + UI) → nvim-notify (renders)
-LspProgress  → fidget (spinner) + snacks.notifier (popup)
-vim.ui.select / vim.ui.input → Snacks
+vim.notify() -> Noice (routes + UI) -> nvim-notify (renders)
+LspProgress  -> fidget (spinner) + snacks.notifier (popup)
+vim.ui.select / vim.ui.input -> Snacks
 ```
 
-## Comandos Úteis
+## Comandos uteis
 
-| Comando | Descrição |
+| Comando | Descricao |
 |---------|-----------|
 | `:w` | Salvar |
 | `:q` | Sair |
@@ -242,9 +256,9 @@ vim.ui.select / vim.ui.input → Snacks
 | `:bdelete` | Fechar buffer |
 | `:CloseAllBuffers` | Fechar todos buffers |
 | `:ReloadConfig` | Recarregar config |
-| `:Notify <msg> [level] [timeout]` | Testar notificação |
+| `:Notify <msg> [level] [timeout]` | Testar notificacao |
 | `:CountWords` | Contar palavras no buffer |
-| `:WrapIn <left> [right]` | Envolver seleção com caracteres |
+| `:WrapIn <left> [right]` | Envolver selecao com caracteres |
 | `:checkhealth` | Verificar status do sistema |
 | `:Lazy` | Gerenciar plugins |
 | `:Mason` | Gerenciar LSP/formatters |
@@ -262,24 +276,24 @@ vim.ui.select / vim.ui.input → Snacks
 
 ```
 ~/.config/nvim/
-├── init.lua
-├── lazyvim.json
-├── lazy-lock.json
-├── stylua.toml
-├── README.md
-├── ATALHOS.md
-├── spell/              # Dicionários (pt_BR, pt, en_US, en)
-├── config_files/       # Configs externas (stylua, prettier)
-└── lua/
-    ├── config/
-    │   ├── init.lua    # Bootstrap
-    │   ├── lazy.lua    # Lazy.nvim setup
-    │   ├── options.lua # Editor options
-    │   ├── keymaps.lua # Keymaps custom
-    │   ├── lsp.lua     # LSP config
-    │   ├── theme.lua   # Theme overrides
-    │   └── utils.lua   # Utility functions
-    └── plugins/        # Plugin configs (one per file)
+|-- init.lua
+|-- lazyvim.json
+|-- lazy-lock.json
+|-- stylua.toml
+|-- README.md
+|-- ATALHOS.md
+|-- spell/              # Dicionarios (pt_BR, pt, en_US, en)
+|-- config_files/       # Configs externas (stylua, prettier)
+`-- lua/
+    |-- config/
+    |   |-- init.lua    # Bootstrap
+    |   |-- lazy.lua    # Lazy.nvim setup
+    |   |-- options.lua # Editor options
+    |   |-- keymaps.lua # Keymaps custom
+    |   |-- lsp.lua     # LSP config
+    |   |-- theme.lua   # Theme overrides
+    |   `-- utils.lua   # Utility functions
+    `-- plugins/        # Plugin configs (one per file)
 ```
 
 ## Spell Check
