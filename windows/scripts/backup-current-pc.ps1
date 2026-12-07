@@ -264,6 +264,7 @@ Write-Host "✅ BACKUP CONCLUÍDO!" -ForegroundColor Green
 Write-Host "═══════════════════════════════════════════════" -ForegroundColor Cyan
 Write-Host ""
 Write-Host "📋 Próximos passos:" -ForegroundColor Yellow
+Write-Host "  0. Rode .\windows\scripts\backup-private.ps1 (chaves e credenciais)"
 Write-Host "  1. Git add + commit + push no repo"
 Write-Host "  2. No novo notebook: clonar repo"
 Write-Host "  3. Rodar .\windows\scripts\migrate-to-new-pc.ps1"

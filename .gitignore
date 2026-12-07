@@ -10,6 +10,7 @@ shared/configs/Opencode/node_modules/
 *.env
 *.env.*
 *.crd
+*.tar.gz.enc
 shared/configs/Opencode/service.json
 
 # Nunca versionar chaves privadas SSH
